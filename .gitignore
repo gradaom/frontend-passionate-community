@@ -25,14 +25,11 @@ yarn-debug.log*
 yarn-error.log*
 
 # local env files
-.env.local
-.env.test
 .env.development.local
 .env.test.local
 .env.production.local
 .env.stage
 .env.master
-.env
 .env.local.bak
 
 # Elastic Beanstalk Files
@@ -44,3 +41,4 @@ yarn-error.log*
 /fab.zip
 
 .vercel
+config.bat
