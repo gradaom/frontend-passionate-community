@@ -3,18 +3,18 @@
   "version": "2.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev && next export",
-    "build": "next build",
-    "start": "NODE_ENV=production next start -p 8080",
+    "dev": "node init && next dev && next export",
+    "build": "node init && next build",
+    "start": "node init && NODE_ENV=production next start -p 8080",
     "lint": "next lint",
     "prettier-fix": "prettier --write .",
     "find:unused": "npx next-unused",
     "storybook": "start-storybook -p 6006",
-    "build-storybook": "build-storybook",
+    "build-storybook": "node init && build-storybook",
     "test": "jest --json --outputFile=./test-results/report.json"
   },
   "dependencies": {
-    "@analytics/google-analytics": "^0.5.2",
+    "@analytics/google-analytics": "^1.1.0",
     "@apollo/client": "^3.4.15",
     "@babel/preset-env": "^7.16.7",
     "@contentful/rich-text-plain-text-renderer": "^15.6.2",
