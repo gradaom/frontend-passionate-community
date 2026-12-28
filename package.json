@@ -14,7 +14,7 @@
     "test": "jest --json --outputFile=./test-results/report.json"
   },
   "dependencies": {
-    "@analytics/google-analytics": "^0.5.2",
+    "@analytics/google-analytics": "^1.1.0",
     "@apollo/client": "^3.4.15",
     "@babel/preset-env": "^7.16.7",
     "@contentful/rich-text-plain-text-renderer": "^15.6.2",
@@ -65,10 +65,10 @@
     "@babel/plugin-proposal-export-default-from": "^7.14.5",
     "@next/eslint-plugin-next": "^11.1.2",
     "@storybook/addon-actions": "^6.3.10",
-    "@storybook/addon-essentials": "^6.3.10",
+    "@storybook/addon-essentials": "^6.5.16",
     "@storybook/addon-jest": "^6.3.10",
     "@storybook/addon-links": "^6.3.10",
-    "@storybook/react": "^6.3.10",
+    "@storybook/react": "^11.1.0",
     "@testing-library/dom": "^8.5.0",
     "@testing-library/jest-dom": "^5.14.1",
     "@testing-library/react": "^12.1.0",
