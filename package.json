@@ -14,7 +14,7 @@
     "test": "jest --json --outputFile=./test-results/report.json"
   },
   "dependencies": {
-    "@analytics/google-analytics": "^0.5.2",
+    "@analytics/google-analytics": "^1.1.0",
     "@apollo/client": "^3.4.15",
     "@babel/preset-env": "^7.16.7",
     "@contentful/rich-text-plain-text-renderer": "^15.6.2",
