@@ -33,7 +33,7 @@
     "analytics": "^0.7.14",
     "apollo-link-rest": "^0.8.0-beta.0",
     "bad-words": "^3.0.4",
-    "contentful": "^9.0.0",
+    "contentful": "^9.3.7",
     "date-fns": "^2.25.0",
     "dateformat": "^4.5.1",
     "formik": "^2.2.9",
